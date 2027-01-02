@@ -1,0 +1,1 @@
+{"d":"Agent 的概念、原理与构建模式 —— 从零打造一个简化版的 Claude Code\n\n我们将以 ReAct 和 Plan-And-Execute 这两种模式为例，为大家讲解 Agent 的概念、原理与构建模式，并在这个过程中为大家演示如何从零打造一个简化版的 Claude Code，让大家彻底明白 Agent 是如何运作的。\n\n时间轴：\n00:00 视频内容介绍\n00:33 什么是 Agent\n03:43 ReAct 模式的运行流程\n05:27 ReAct 模式的实现原理\n10:49 动手实现一个 ReAct Agent\n18:53 ReAct 运行时序图\n20:21 Plan-And-Execute 模式介绍\n21:20 Plan-And-Execute 运行流程","l":6934,"c":181}

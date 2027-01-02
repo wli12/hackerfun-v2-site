@@ -1,0 +1,23 @@
+{
+  "name": "HackerFun",
+  "short_name": "HackerFun",
+  "description": "YouTube 和 B站上有深度的创作者：每位都标了深度星级，视频直接在这里播放。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#fb7299",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

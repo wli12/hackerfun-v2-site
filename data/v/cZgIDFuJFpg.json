@@ -1,0 +1,1 @@
+{"d":"A model is 99.999997% sure it's right, so it still has a tiny loss. But PyTorch says that loss is exactly 0, and the gradient for the right answer vanishes too. Here is the fix for this numerical bug.\n\nA Fix for Softmax and Cross-Entropy: https://arxiv.org/abs/2610.31642","l":74,"c":0}

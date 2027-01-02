@@ -1,0 +1,1 @@
+{"d":"Speculative decoding is a super cool trick: a small draft model guesses several tokens ahead, and the big model checks them all in one parallel pass. LLM inference gets up to 2–3× faster with no loss in quality: the output stays exactly as if the large model wrote it.\n\nFull explanation: https://youtu.be/l8gWQlrVOKQ","l":126,"c":1}
